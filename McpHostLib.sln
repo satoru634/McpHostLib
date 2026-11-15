@@ -7,6 +7,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "McpHostLib", "McpHostLib\Mc
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "McpHostLibTests", "McpHostLibTests\McpHostLibTests.csproj", "{838BA886-98F8-470B-8582-2CF1773AC3A0}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "McpHostLibTestServer", "McpHostLibTestServer\McpHostLibTestServer.csproj", "{75E386A1-80EC-4F28-9733-F687383D9E5F}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -41,6 +43,18 @@ Global
 		{838BA886-98F8-470B-8582-2CF1773AC3A0}.Release|x64.Build.0 = Release|Any CPU
 		{838BA886-98F8-470B-8582-2CF1773AC3A0}.Release|x86.ActiveCfg = Release|Any CPU
 		{838BA886-98F8-470B-8582-2CF1773AC3A0}.Release|x86.Build.0 = Release|Any CPU
+		{75E386A1-80EC-4F28-9733-F687383D9E5F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{75E386A1-80EC-4F28-9733-F687383D9E5F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{75E386A1-80EC-4F28-9733-F687383D9E5F}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{75E386A1-80EC-4F28-9733-F687383D9E5F}.Debug|x64.Build.0 = Debug|Any CPU
+		{75E386A1-80EC-4F28-9733-F687383D9E5F}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{75E386A1-80EC-4F28-9733-F687383D9E5F}.Debug|x86.Build.0 = Debug|Any CPU
+		{75E386A1-80EC-4F28-9733-F687383D9E5F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{75E386A1-80EC-4F28-9733-F687383D9E5F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{75E386A1-80EC-4F28-9733-F687383D9E5F}.Release|x64.ActiveCfg = Release|Any CPU
+		{75E386A1-80EC-4F28-9733-F687383D9E5F}.Release|x64.Build.0 = Release|Any CPU
+		{75E386A1-80EC-4F28-9733-F687383D9E5F}.Release|x86.ActiveCfg = Release|Any CPU
+		{75E386A1-80EC-4F28-9733-F687383D9E5F}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

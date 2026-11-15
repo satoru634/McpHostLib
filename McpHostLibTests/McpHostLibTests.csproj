@@ -25,6 +25,8 @@
 
   <ItemGroup>
     <ProjectReference Include="..\McpHostLib\McpHostLib.csproj" />
+    <!-- 結合テストで起動する MCP サーバー（出力フォルダーに exe をコピーする） -->
+    <ProjectReference Include="..\McpHostLibTestServer\McpHostLibTestServer.csproj" />
   </ItemGroup>
 
 </Project>

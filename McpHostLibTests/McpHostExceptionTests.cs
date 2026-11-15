@@ -5,29 +5,24 @@ namespace McpHostLibTests
     public class McpHostExceptionTests
     {
         [Fact]
-        public void Constructor_SetsMessageAndInnerException()
+        public void Constructor_SetsKindMessageAndInnerException()
         {
             InvalidOperationException inner = new InvalidOperationException("inner");
 
-            McpHostException ex = new McpHostException("プラグインを起動できませんでした。", inner);
+            McpHostException ex = new McpHostException(McpHostErrorKind.RequestFailed, "失敗しました。", inner);
 
-            Assert.Equal("プラグインを起動できませんでした。", ex.Message);
+            Assert.Equal(McpHostErrorKind.RequestFailed, ex.Kind);
+            Assert.Equal("失敗しました。", ex.Message);
             Assert.Same(inner, ex.InnerException);
         }
 
         [Fact]
         public void Constructor_WithoutInnerException_InnerIsNull()
         {
-            McpHostException ex = new McpHostException("message");
+            McpHostException ex = new McpHostException(McpHostErrorKind.NotRunning, "message");
 
+            Assert.Equal(McpHostErrorKind.NotRunning, ex.Kind);
             Assert.Null(ex.InnerException);
-        }
-
-        [Fact]
-        public void McpSdk_IsReferenced()
-        {
-            // MCP の C# SDK（ModelContextProtocol.Core）を参照できていることを確かめる
-            Assert.Equal("ModelContextProtocol.Core", typeof(ModelContextProtocol.Client.McpClient).Assembly.GetName().Name);
         }
     }
 }

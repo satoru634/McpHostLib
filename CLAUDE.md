@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## プロジェクト概要
 
-[MCP（Model Context Protocol）](https://modelcontextprotocol.io/) 方式のプラグインを扱うホストライブラリ。プラグインのマニフェスト（`plugin.json`）の読み込み、プラグインのプロセスの起動・停止・再起動、MCP クライアント（標準入出力で通信し、ツール・プロンプトの一覧の取得とツールの実行を行う）を提供する予定。
+[MCP（Model Context Protocol）](https://modelcontextprotocol.io/) 方式のプラグインを扱うホストライブラリ。プラグインのマニフェスト（`plugin.json`）の読み込み、プラグインのプロセスの起動・停止・再起動、MCP クライアント（標準入出力で通信し、ツール・プロンプトの一覧の取得、ツールの実行、プロンプトの取得を行う）を提供する。
 
 **MCP 方式のプラグインに関するクラスのみ** を置く。Discord・Ollama などの外部サービスや UI（WPF など）に関するコードは置かない。MCP の通信には、公式の C# SDK（`ModelContextProtocol.Core`）を使う。
 
@@ -31,6 +31,8 @@ dotnet test McpHostLib.sln --filter "FullyQualifiedName~McpHostExceptionTests"
 ```
 
 環境によっては `dotnet test` が xunit.v3 のテストを検出できないことがある（既知の環境依存事象）。その場合は `McpHostLibTests/bin/Debug/net8.0/McpHostLibTests.exe` を直接実行する（xunit.v3 の in-process ランナー）ことでテスト結果を確認できる。
+
+結合テストは、テスト用の MCP サーバー（`McpHostLibTestServer`）のプロセスを実際に起動する（テストの出力フォルダーにコピーされる）。プラグインの管理の振る舞いは、接続をフェイク（`Fakes/FakePluginConnection`）に差し替えてテストする。
 
 ## 開発ルール
 
