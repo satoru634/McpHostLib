@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+
+  <data name="Manifest_FileMissing" xml:space="preserve"><value>plugin.json がありません。</value></data>
+  <data name="Manifest_ReadFailed" xml:space="preserve"><value>plugin.json を読み込めませんでした: {0}</value></data>
+  <data name="Manifest_InvalidJson" xml:space="preserve"><value>plugin.json を JSON として解釈できませんでした: {0}</value></data>
+  <data name="Manifest_NotObject" xml:space="preserve"><value>plugin.json の最上位は、JSON のオブジェクトにしてください。</value></data>
+  <data name="Manifest_Missing" xml:space="preserve"><value>項目「{0}」がありません（または空です）。</value></data>
+  <data name="Manifest_MustBeString" xml:space="preserve"><value>項目「{0}」は文字列にしてください。</value></data>
+  <data name="Manifest_MustBeStringArray" xml:space="preserve"><value>項目「{0}」は文字列の配列にしてください。</value></data>
+  <data name="Manifest_MustBeObjectArray" xml:space="preserve"><value>項目「{0}」はオブジェクトの配列にしてください。</value></data>
+  <data name="Manifest_InvalidId" xml:space="preserve"><value>項目「id」（{0}）は、英小文字・数字・「.」・「-」の 64 文字以内にし、先頭と末尾を英小文字か数字にしてください。</value></data>
+  <data name="Manifest_DuplicateId" xml:space="preserve"><value>id「{0}」が、フォルダー「{1}」のプラグインと重なっています。</value></data>
+  <data name="Manifest_InvalidSettingKey" xml:space="preserve"><value>設定の key「{0}」は、英字・数字・「_」だけを使い、先頭を英字か「_」にしてください。</value></data>
+  <data name="Manifest_DuplicateSettingKey" xml:space="preserve"><value>設定の key「{0}」が重なっています（大文字・小文字は区別しません）。</value></data>
+  <data name="Manifest_InvalidSettingType" xml:space="preserve"><value>設定「{0}」の type「{1}」は、string・secret・number・boolean・choice のいずれかにしてください。</value></data>
+  <data name="Manifest_InvalidSettingDefault" xml:space="preserve"><value>設定「{0}」の既定値（default）が、型（{1}）に合っていません。</value></data>
+  <data name="Manifest_SecretDefault" xml:space="preserve"><value>設定「{0}」は secret 型のため、既定値（default）を指定できません。</value></data>
+  <data name="Manifest_InvalidChoices" xml:space="preserve"><value>設定「{0}」の choices は、重ならない 1 つ以上の文字列の配列にしてください。</value></data>
+  <data name="Manifest_InvalidCommandName" xml:space="preserve"><value>スラッシュコマンドの名前「{0}」は、英小文字・数字・「-」・「_」の 1〜32 文字にしてください。</value></data>
+  <data name="Manifest_DuplicateCommandName" xml:space="preserve"><value>スラッシュコマンドの名前「{0}」が重なっています。</value></data>
+  <data name="Manifest_InvalidCommandDescription" xml:space="preserve"><value>スラッシュコマンド「{0}」の説明（description）は、1〜100 文字にしてください。</value></data>
+  <data name="Plugin_Started" xml:space="preserve"><value>プラグイン「{0}」を起動しました（ツール {1} 個・プロンプト {2} 個）。</value></data>
+  <data name="Plugin_StartFailed" xml:space="preserve"><value>プラグイン「{0}」を起動できませんでした。</value></data>
+  <data name="Plugin_Exited" xml:space="preserve"><value>プラグイン「{0}」が終了しました。</value></data>
+  <data name="Plugin_Restarting" xml:space="preserve"><value>プラグイン「{0}」を起動し直します（{1}/{2} 回目）。</value></data>
+  <data name="Plugin_GaveUp" xml:space="preserve"><value>プラグイン「{0}」は、{1} 回起動し直しても起動できなかったため、ボットを停止するまで使えません。</value></data>
+  <data name="Plugin_Stopped" xml:space="preserve"><value>プラグイン「{0}」を停止しました。</value></data>
+  <data name="Detail_CommandNotFound" xml:space="preserve"><value>コマンド「{0}」が見つかりません（プラグインのフォルダーと PATH を探しました）。</value></data>
+  <data name="Detail_InitializationTimeout" xml:space="preserve"><value>MCP の初期化が {0} 秒以内に終わりませんでした。</value></data>
+  <data name="Detail_ProcessExited" xml:space="preserve"><value>プラグインのプロセスが終了しました。</value></data>
+  <data name="Detail_ExitCode" xml:space="preserve"><value>終了コード: {0}</value></data>
+  <data name="Detail_StandardErrorTail" xml:space="preserve"><value>標準エラーの最後の出力:</value></data>
+  <data name="Error_NotRunning" xml:space="preserve"><value>プラグイン「{0}」は動いていません。</value></data>
+  <data name="Error_ToolCallFailed" xml:space="preserve"><value>プラグイン「{0}」のツール「{1}」を実行できませんでした: {2}</value></data>
+  <data name="Error_PromptFailed" xml:space="preserve"><value>プラグイン「{0}」のプロンプト「{1}」を取得できませんでした: {2}</value></data>
+  <data name="Error_ArgumentsNotObject" xml:space="preserve"><value>ツールの引数は、JSON のオブジェクトにしてください。</value></data>
+  <data name="Result_ImageOmitted" xml:space="preserve"><value>（画像は省略しました）</value></data>
+  <data name="Result_AudioOmitted" xml:space="preserve"><value>（音声は省略しました）</value></data>
+  <data name="Result_ContentOmitted" xml:space="preserve"><value>（テキストにできない内容は省略しました）</value></data>
+</root>

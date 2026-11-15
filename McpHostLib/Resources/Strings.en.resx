@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+
+  <data name="Manifest_FileMissing" xml:space="preserve"><value>plugin.json was not found.</value></data>
+  <data name="Manifest_ReadFailed" xml:space="preserve"><value>Could not read plugin.json: {0}</value></data>
+  <data name="Manifest_InvalidJson" xml:space="preserve"><value>plugin.json is not valid JSON: {0}</value></data>
+  <data name="Manifest_NotObject" xml:space="preserve"><value>The top level of plugin.json must be a JSON object.</value></data>
+  <data name="Manifest_Missing" xml:space="preserve"><value>The property "{0}" is missing or empty.</value></data>
+  <data name="Manifest_MustBeString" xml:space="preserve"><value>The property "{0}" must be a string.</value></data>
+  <data name="Manifest_MustBeStringArray" xml:space="preserve"><value>The property "{0}" must be an array of strings.</value></data>
+  <data name="Manifest_MustBeObjectArray" xml:space="preserve"><value>The property "{0}" must be an array of objects.</value></data>
+  <data name="Manifest_InvalidId" xml:space="preserve"><value>The property "id" ({0}) must be up to 64 characters of lowercase letters, digits, "." and "-", and must start and end with a lowercase letter or digit.</value></data>
+  <data name="Manifest_DuplicateId" xml:space="preserve"><value>The id "{0}" conflicts with the plugin in the folder "{1}".</value></data>
+  <data name="Manifest_InvalidSettingKey" xml:space="preserve"><value>The setting key "{0}" must consist of letters, digits and "_", and must start with a letter or "_".</value></data>
+  <data name="Manifest_DuplicateSettingKey" xml:space="preserve"><value>The setting key "{0}" is duplicated (case-insensitive).</value></data>
+  <data name="Manifest_InvalidSettingType" xml:space="preserve"><value>The type "{1}" of the setting "{0}" must be one of string, secret, number, boolean and choice.</value></data>
+  <data name="Manifest_InvalidSettingDefault" xml:space="preserve"><value>The default value of the setting "{0}" does not match its type ({1}).</value></data>
+  <data name="Manifest_SecretDefault" xml:space="preserve"><value>The setting "{0}" is of type secret, so it cannot have a default value.</value></data>
+  <data name="Manifest_InvalidChoices" xml:space="preserve"><value>The choices of the setting "{0}" must be an array of one or more distinct strings.</value></data>
+  <data name="Manifest_InvalidCommandName" xml:space="preserve"><value>The slash command name "{0}" must be 1 to 32 characters of lowercase letters, digits, "-" and "_".</value></data>
+  <data name="Manifest_DuplicateCommandName" xml:space="preserve"><value>The slash command name "{0}" is duplicated.</value></data>
+  <data name="Manifest_InvalidCommandDescription" xml:space="preserve"><value>The description of the slash command "{0}" must be 1 to 100 characters.</value></data>
+  <data name="Plugin_Started" xml:space="preserve"><value>Started the plugin "{0}" ({1} tools, {2} prompts).</value></data>
+  <data name="Plugin_StartFailed" xml:space="preserve"><value>Could not start the plugin "{0}".</value></data>
+  <data name="Plugin_Exited" xml:space="preserve"><value>The plugin "{0}" exited.</value></data>
+  <data name="Plugin_Restarting" xml:space="preserve"><value>Restarting the plugin "{0}" (attempt {1} of {2}).</value></data>
+  <data name="Plugin_GaveUp" xml:space="preserve"><value>The plugin "{0}" could not be started after {1} restarts, so it is unavailable until the bot is stopped.</value></data>
+  <data name="Plugin_Stopped" xml:space="preserve"><value>Stopped the plugin "{0}".</value></data>
+  <data name="Detail_CommandNotFound" xml:space="preserve"><value>The command "{0}" was not found (searched the plugin folder and PATH).</value></data>
+  <data name="Detail_InitializationTimeout" xml:space="preserve"><value>The MCP initialization did not finish within {0} seconds.</value></data>
+  <data name="Detail_ProcessExited" xml:space="preserve"><value>The plugin process exited.</value></data>
+  <data name="Detail_ExitCode" xml:space="preserve"><value>Exit code: {0}</value></data>
+  <data name="Detail_StandardErrorTail" xml:space="preserve"><value>Last lines of standard error:</value></data>
+  <data name="Error_NotRunning" xml:space="preserve"><value>The plugin "{0}" is not running.</value></data>
+  <data name="Error_ToolCallFailed" xml:space="preserve"><value>Could not run the tool "{1}" of the plugin "{0}": {2}</value></data>
+  <data name="Error_PromptFailed" xml:space="preserve"><value>Could not get the prompt "{1}" of the plugin "{0}": {2}</value></data>
+  <data name="Error_ArgumentsNotObject" xml:space="preserve"><value>The tool arguments must be a JSON object.</value></data>
+  <data name="Result_ImageOmitted" xml:space="preserve"><value>(image omitted)</value></data>
+  <data name="Result_AudioOmitted" xml:space="preserve"><value>(audio omitted)</value></data>
+  <data name="Result_ContentOmitted" xml:space="preserve"><value>(non-text content omitted)</value></data>
+</root>
