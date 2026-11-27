@@ -17,6 +17,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - 実装状況: @.claude/implementation_status.md
 - 技術スタック・設計: @.claude/tech_stack.md
 - ディレクトリ構成: @.claude/directory_structure.md
+- クラス関係図（Mermaid。クラスの依存関係と主なメンバー）: `.claude/class_diagram.md`
+
+クラス関係図は分量が多いため、常には読み込まない（`@` を付けていない）。クラスの役割や依存関係を調べるときに読むこと。
 
 ## ビルド・テスト
 
@@ -41,6 +44,7 @@ dotnet test McpHostLib.sln --filter "FullyQualifiedName~McpHostExceptionTests"
 - ユニットテストがパスするまで次の実装に進まないこと。
 - 指示があるまでコミットしないこと。
 - ファイルやディレクトリ構成を変更した場合は、CLAUDE.md および `.claude` 配下に記載の該当箇所も変更する。
+- クラスを追加・削除した場合や、クラスの役割・依存関係・主なメンバーを変えた場合は、`.claude/class_diagram.md` も更新する。利用側リポジトリの `.claude/class_overview.md`・`.claude/class_diagram.md` にも本ライブラリのクラスを載せているため、利用側にも反映する。
 - プルリクマージ後は、作業ブランチをローカル・リモート共に削除し、master ブランチを最新にする。利用側リポジトリの submodule 参照も更新する。
 
 ## コーディング規約
