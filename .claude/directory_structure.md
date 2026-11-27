@@ -5,7 +5,7 @@ McpHostLib/                                 <- リポジトリルート
   McpHostLib.sln
   CLAUDE.md
   LICENSE
-  .claude/                                  <- Claude Code 向けドキュメント
+  .claude/                                  <- Claude Code 向けドキュメント（実装状況・技術スタック・ディレクトリ構成・クラス関係図 class_diagram.md）
   McpHostLib/                               <- クラスライブラリ（net8.0、ModelContextProtocol.Core）
     McpHostLib.csproj
     McpHostException.cs                     <- 本ライブラリが送出する例外と、原因の種類（McpHostErrorKind）
