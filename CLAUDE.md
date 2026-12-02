@@ -44,6 +44,7 @@ dotnet test McpHostLib.sln --filter "FullyQualifiedName~McpHostExceptionTests"
 - ユニットテストがパスするまで次の実装に進まないこと。
 - 指示があるまでコミットしないこと。
 - ファイルやディレクトリ構成を変更した場合は、CLAUDE.md および `.claude` 配下に記載の該当箇所も変更する。
+- 主な機能・公開 API の使い方・動作環境を変えた場合は、`README.md`（日本語）と `README.en.md`（英語）の両方を更新する。
 - クラスを追加・削除した場合や、クラスの役割・依存関係・主なメンバーを変えた場合は、`.claude/class_diagram.md` も更新する。利用側リポジトリの `.claude/class_overview.md`・`.claude/class_diagram.md` にも本ライブラリのクラスを載せているため、利用側にも反映する。
 - プルリクマージ後は、作業ブランチをローカル・リモート共に削除し、master ブランチを最新にする。利用側リポジトリの submodule 参照も更新する。
 
